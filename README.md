@@ -85,13 +85,7 @@ psql -d volunteer_management -f database/seed.sql
 
 ## Demo Accounts
 
-| Role         | Email                   | Password      |
-| ------------ | ----------------------- | ------------- |
-| Admin        | admin@volunteerhub.test | Admin123!     |
-| Volunteer    | maya.volunteer@test     | Volunteer123! |
-| Volunteer    | liam.volunteer@test     | Volunteer123! |
-| Organization | hello@greenfuture.test  | Org123!       |
-| Organization | ops@citycare.test       | Org123!       |
+Demo credentials available on request.
 
 ## Key Features
 
